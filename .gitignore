@@ -1,0 +1,12 @@
+node_modules/
+extension/dist/
+extension/node_modules/
+service/__pycache__/
+service/app/__pycache__/
+service/tests/__pycache__/
+service/.pytest_cache/
+service/inspection_log.jsonl
+service/.env
+*.pyc
+.DS_Store
+Thumbs.db
